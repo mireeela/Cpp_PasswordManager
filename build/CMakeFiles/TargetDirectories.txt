@@ -1,0 +1,3 @@
+C:/a/prog/passwordManager/build/CMakeFiles/main.dir
+C:/a/prog/passwordManager/build/CMakeFiles/ALL_BUILD.dir
+C:/a/prog/passwordManager/build/CMakeFiles/ZERO_CHECK.dir
